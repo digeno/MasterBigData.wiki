@@ -1,1 +1,1 @@
-# PoC Streaming Data Pipeline  (Proyecto fin de Máster)
+# PoC Streaming Data Pipeline
