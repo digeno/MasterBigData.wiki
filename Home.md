@@ -1,1 +1,4 @@
 # PoC Streaming Data Pipeline
+El objetivo del proyecto tiene dos orientaciones distintas:
+*  Entender distintos tipos de arquitecturas HA, para lo cual se estudiará e implementará, una arquitectura con distintos clusters sobre 6 placas raspberry pi. En concreto se analizarán los distintos paradigmas implementados en Zookeeper, Kafka y Elasticsearch que después de utilizarán para construir un pipeline de datos en streaming.
+* Construir un pipeline entre dos sistemas diferentes usando Kafka como intermediario. En particular moviendo datos de Twitter hasta Elasticsearch enviando los datos primero desde Twitter hasta Kafka y después de Kafka a ElasticSearch.
